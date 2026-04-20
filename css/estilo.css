@@ -1,0 +1,42 @@
+body
+{
+    background-color: aquamarine;
+}
+.padre
+{
+    background-color: blue;
+    padding: 10px;
+}
+.titulo, .contenido, .pie 
+{
+    background-color: blueviolet;
+    margin: 5px;
+    padding: 5px;
+}
+.foto
+{
+    background-color: cadetblue;
+    width: 45%;
+    height: 60%;
+    padding: 5px;
+}
+img
+{
+    width: 100%;
+    height: 100%;
+}
+.texto
+{
+    background-color: darkcyan;
+    width: 100%;
+    height: 145px;
+    padding: 5px;
+}
+.contenido
+{
+    display: flex;
+}
+.titulo, .pie
+{
+    text-align: center;
+}
